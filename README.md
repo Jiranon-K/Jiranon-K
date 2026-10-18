@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Welcome to My Repository</h1>
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1200&color=FF9292&center=true&vCenter=true&width=440&lines=Junior+Software+Developer;Continuous+Learner;Building+things+for+the+web" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1200&color=FF9292&center=true&vCenter=true&width=440&lines=Software+Developer;Continuous+Learner;Building+things+for+the+web" alt="Typing SVG" />
   </p>
   <p>
     <img src="https://github.com/user-attachments/assets/9e195bdf-27d7-4355-85dc-d9a97071ebea" width="320" alt="thinking hmm" />
@@ -20,7 +20,7 @@
 | | | |
 |:---:|:---|:---|
 | 📍 | **Location** | Thailand 🇹🇭 |
-| 💼 | **Role** | Junior Software Developer |
+| 💼 | **Role** | Software Developer |
 | 🌱 | **Currently learning** | <!-- TODO --> |
 | 🔗 | **Portfolio** | <!-- TODO --> |
 | 📫 | **Contact** | [jiranon46@gmail.com](mailto:jiranon46@gmail.com) |
