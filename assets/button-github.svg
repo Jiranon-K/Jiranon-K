@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 52" width="200" height="52" shape-rendering="crispEdges" role="img" aria-label="GITHUB"><title>GITHUB</title><style>
+.drift-far{animation:drift 90s steps(210) infinite}
+.drift-mid{animation:drift 50s steps(210) infinite}
+.drift-near{animation:drift 28s steps(210) infinite}
+.float-a{animation:float 5s ease-in-out infinite alternate}
+.float-b{animation:float 7s ease-in-out -2s infinite alternate}
+.float-c{animation:float 6s ease-in-out -4s infinite alternate}
+.ripple{opacity:0;transform-box:fill-box;transform-origin:center;animation:ripple 3s ease-out infinite}
+.orbit-x{animation:orbit-x 3s ease-in-out -1.5s infinite alternate}
+.orbit-y{animation:orbit-y 3s ease-in-out infinite alternate}
+.orbit-front{opacity:0;animation:orbit-front 6s steps(1) infinite}
+.orbit-back{animation:orbit-back 6s steps(1) infinite}
+.comet{opacity:0;animation:comet 8s linear infinite}
+.bob{animation:bob 1s linear infinite}
+.bob-late{animation:bob 1s linear -.5s infinite}
+@keyframes drift{to{transform:translateX(-840px)}}
+@keyframes bob{0%,49%{transform:translateY(0)}50%,100%{transform:translateY(-4px)}}
+@keyframes float{from{transform:translateY(-5px)}to{transform:translateY(5px)}}
+@keyframes ripple{0%{transform:scale(.55);opacity:.9}100%{transform:scale(1.25);opacity:0}}
+@keyframes orbit-x{from{transform:translateX(-92px)}to{transform:translateX(92px)}}
+@keyframes orbit-y{from{transform:translateY(-26px)}to{transform:translateY(26px)}}
+@keyframes orbit-front{0%{opacity:0}25%{opacity:1}75%,100%{opacity:0}}
+@keyframes orbit-back{0%{opacity:1}25%{opacity:0}75%,100%{opacity:1}}
+@keyframes comet{0%{transform:translate(0,0);opacity:0}3%{opacity:1}14%,100%{transform:translate(-280px,140px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x="4" y="6" width="192" height="46" fill="#B85A5A"/><rect x="0" y="10" width="200" height="38" fill="#B85A5A"/><rect x="8" y="10" width="184" height="38" fill="#B85A5A"/><rect x="4" y="14" width="192" height="30" fill="#B85A5A"/><rect x="4" y="0" width="192" height="46" fill="#201E1D"/><rect x="0" y="4" width="200" height="38" fill="#201E1D"/><rect x="8" y="4" width="184" height="38" fill="#FF9292"/><rect x="4" y="8" width="192" height="30" fill="#FF9292"/><path d="M67 16h6v2h-6zM65 18h2v2h-2zM73 18h2v2h-2zM65 20h2v2h-2zM65 22h2v2h-2zM69 22h6v2h-6zM65 24h2v2h-2zM73 24h2v2h-2zM65 26h2v2h-2zM73 26h2v2h-2zM67 28h6v2h-6zM77 16h10v2h-10zM81 18h2v2h-2zM81 20h2v2h-2zM81 22h2v2h-2zM81 24h2v2h-2zM81 26h2v2h-2zM77 28h10v2h-10zM89 16h10v2h-10zM93 18h2v2h-2zM93 20h2v2h-2zM93 22h2v2h-2zM93 24h2v2h-2zM93 26h2v2h-2zM93 28h2v2h-2zM101 16h2v2h-2zM109 16h2v2h-2zM101 18h2v2h-2zM109 18h2v2h-2zM101 20h2v2h-2zM109 20h2v2h-2zM101 22h10v2h-10zM101 24h2v2h-2zM109 24h2v2h-2zM101 26h2v2h-2zM109 26h2v2h-2zM101 28h2v2h-2zM109 28h2v2h-2zM113 16h2v2h-2zM121 16h2v2h-2zM113 18h2v2h-2zM121 18h2v2h-2zM113 20h2v2h-2zM121 20h2v2h-2zM113 22h2v2h-2zM121 22h2v2h-2zM113 24h2v2h-2zM121 24h2v2h-2zM113 26h2v2h-2zM121 26h2v2h-2zM115 28h6v2h-6zM125 16h8v2h-8zM125 18h2v2h-2zM133 18h2v2h-2zM125 20h2v2h-2zM133 20h2v2h-2zM125 22h8v2h-8zM125 24h2v2h-2zM133 24h2v2h-2zM125 26h2v2h-2zM133 26h2v2h-2zM125 28h8v2h-8z" fill="#201E1D"/></svg>

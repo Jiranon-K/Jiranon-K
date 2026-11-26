@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 52" width="200" height="52" shape-rendering="crispEdges" role="img" aria-label="EMAIL"><title>EMAIL</title><style>
+.drift-far{animation:drift 90s steps(210) infinite}
+.drift-mid{animation:drift 50s steps(210) infinite}
+.drift-near{animation:drift 28s steps(210) infinite}
+.float-a{animation:float 5s ease-in-out infinite alternate}
+.float-b{animation:float 7s ease-in-out -2s infinite alternate}
+.float-c{animation:float 6s ease-in-out -4s infinite alternate}
+.ripple{opacity:0;transform-box:fill-box;transform-origin:center;animation:ripple 3s ease-out infinite}
+.orbit-x{animation:orbit-x 3s ease-in-out -1.5s infinite alternate}
+.orbit-y{animation:orbit-y 3s ease-in-out infinite alternate}
+.orbit-front{opacity:0;animation:orbit-front 6s steps(1) infinite}
+.orbit-back{animation:orbit-back 6s steps(1) infinite}
+.comet{opacity:0;animation:comet 8s linear infinite}
+.bob{animation:bob 1s linear infinite}
+.bob-late{animation:bob 1s linear -.5s infinite}
+@keyframes drift{to{transform:translateX(-840px)}}
+@keyframes bob{0%,49%{transform:translateY(0)}50%,100%{transform:translateY(-4px)}}
+@keyframes float{from{transform:translateY(-5px)}to{transform:translateY(5px)}}
+@keyframes ripple{0%{transform:scale(.55);opacity:.9}100%{transform:scale(1.25);opacity:0}}
+@keyframes orbit-x{from{transform:translateX(-92px)}to{transform:translateX(92px)}}
+@keyframes orbit-y{from{transform:translateY(-26px)}to{transform:translateY(26px)}}
+@keyframes orbit-front{0%{opacity:0}25%{opacity:1}75%,100%{opacity:0}}
+@keyframes orbit-back{0%{opacity:1}25%{opacity:0}75%,100%{opacity:1}}
+@keyframes comet{0%{transform:translate(0,0);opacity:0}3%{opacity:1}14%,100%{transform:translate(-280px,140px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x="4" y="6" width="192" height="46" fill="#B85A5A"/><rect x="0" y="10" width="200" height="38" fill="#B85A5A"/><rect x="8" y="10" width="184" height="38" fill="#B85A5A"/><rect x="4" y="14" width="192" height="30" fill="#B85A5A"/><rect x="4" y="0" width="192" height="46" fill="#201E1D"/><rect x="0" y="4" width="200" height="38" fill="#201E1D"/><rect x="8" y="4" width="184" height="38" fill="#FF9292"/><rect x="4" y="8" width="192" height="30" fill="#FF9292"/><path d="M71 16h10v2h-10zM71 18h2v2h-2zM71 20h2v2h-2zM71 22h8v2h-8zM71 24h2v2h-2zM71 26h2v2h-2zM71 28h10v2h-10zM83 16h2v2h-2zM91 16h2v2h-2zM83 18h4v2h-4zM89 18h4v2h-4zM83 20h2v2h-2zM87 20h2v2h-2zM91 20h2v2h-2zM83 22h2v2h-2zM87 22h2v2h-2zM91 22h2v2h-2zM83 24h2v2h-2zM91 24h2v2h-2zM83 26h2v2h-2zM91 26h2v2h-2zM83 28h2v2h-2zM91 28h2v2h-2zM97 16h6v2h-6zM95 18h2v2h-2zM103 18h2v2h-2zM95 20h2v2h-2zM103 20h2v2h-2zM95 22h10v2h-10zM95 24h2v2h-2zM103 24h2v2h-2zM95 26h2v2h-2zM103 26h2v2h-2zM95 28h2v2h-2zM103 28h2v2h-2zM107 16h10v2h-10zM111 18h2v2h-2zM111 20h2v2h-2zM111 22h2v2h-2zM111 24h2v2h-2zM111 26h2v2h-2zM107 28h10v2h-10zM119 16h2v2h-2zM119 18h2v2h-2zM119 20h2v2h-2zM119 22h2v2h-2zM119 24h2v2h-2zM119 26h2v2h-2zM119 28h10v2h-10z" fill="#201E1D"/></svg>
